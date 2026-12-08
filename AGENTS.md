@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Sales page
+- Checkout URLs live in src/lib/checkout.ts; always link via withTracking() so visitor UTMs carry to checkout without overwriting.
+- Meta Pixel and UTMify are loaded only in __root.tsx head(); never add them elsewhere (avoids duplicate PageView).
+- Page images are pre-compressed webp in public/images with fixed names the user chose.
