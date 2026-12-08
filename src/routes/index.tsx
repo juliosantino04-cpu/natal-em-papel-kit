@@ -111,9 +111,6 @@ function Index() {
             <h1 className="font-display text-4xl font-bold leading-[1.05] text-emerald-deep sm:text-5xl">
               🎄 300 Modelos de Lembrancinhas de Natal Prontas para Imprimir!
             </h1>
-            <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
-              Tenha centenas de ideias lindas para preparar lembrancinhas natalinas sem precisar criar nada do zero. É só escolher, imprimir, recortar e montar!
-            </p>
             <div className="mx-auto mt-8 max-w-sm md:hidden">
               <HeroImage />
             </div>
