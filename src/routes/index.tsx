@@ -108,9 +108,6 @@ function Index() {
       <header className="px-5 pt-10 pb-16 sm:pt-16">
         <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
           <div className="text-center md:text-left">
-            <p className="mb-4 inline-block rounded-full bg-gold-soft px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-emerald-deep">
-              Kit digital · PDF
-            </p>
             <h1 className="font-display text-4xl font-bold leading-[1.05] text-emerald-deep sm:text-5xl">
               🎄 300 Modelos de Lembrancinhas de Natal Prontas para Imprimir!
             </h1>
