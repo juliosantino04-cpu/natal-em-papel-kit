@@ -154,23 +154,11 @@ function Index() {
       <section className="bg-card px-5 py-16 sm:py-20">
         <div className="mx-auto max-w-5xl">
           <SectionTitle eyebrow="O que você vai receber" title="300 Modelos Exclusivos de Lembrancinhas de Natal" oneLine />
-          <ul className="mx-auto mb-12 grid max-w-3xl gap-3 sm:grid-cols-2">
+          <ul className="mx-auto grid max-w-3xl gap-3 sm:grid-cols-2">
             {receives.map((r) => (
               <MiniCard key={r.label} icon={r.icon} label={r.label} />
             ))}
           </ul>
-          <div className="columns-2 gap-3 sm:gap-4 md:columns-3">
-            {[1, 2, 3, 4, 5].map((n) => (
-              <img
-                key={n}
-                src={`/images/produto-0${n}.webp`}
-                alt={`Exemplo de lembrancinha de Natal ${n}`}
-                loading="lazy"
-                decoding="async"
-                className="mb-3 w-full break-inside-avoid rounded-2xl border border-border shadow-sm sm:mb-4"
-              />
-            ))}
-          </div>
         </div>
         <div className="esteira -mx-5 mt-10 overflow-hidden" aria-label="Exemplos de lembrancinhas">
           <div className="esteira-track flex w-max gap-3 sm:gap-4">
