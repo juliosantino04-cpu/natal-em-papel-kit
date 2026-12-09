@@ -35,11 +35,21 @@ function CtaLink({ href, children, className = "" }: { href: string; children: R
   );
 }
 
-function SectionTitle({ eyebrow, title }: { eyebrow?: string; title: string }) {
+function SectionTitle({ eyebrow, title, oneLine }: { eyebrow?: string; title: string; oneLine?: boolean }) {
   return (
-    <div className="mx-auto mb-10 max-w-2xl text-center">
-      {eyebrow && <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-gold">{eyebrow}</p>}
-      <h2 className="font-display text-3xl font-bold leading-tight text-emerald-deep sm:text-4xl">{title}</h2>
+    <div className={`mx-auto mb-10 text-center ${oneLine ? "max-w-4xl" : "max-w-2xl"}`}>
+      {eyebrow && (
+        <p className={`mb-3 font-semibold uppercase tracking-[0.2em] text-gold ${oneLine ? "text-sm sm:text-base" : "text-xs"}`}>
+          {eyebrow}
+        </p>
+      )}
+      <h2
+        className={`font-display font-bold leading-tight text-emerald-deep ${
+          oneLine ? "whitespace-nowrap text-[clamp(0.95rem,4.3vw,2rem)]" : "text-3xl sm:text-4xl"
+        }`}
+      >
+        {title}
+      </h2>
     </div>
   );
 }
@@ -143,7 +153,7 @@ function Index() {
       {/* What you get */}
       <section className="bg-card px-5 py-16 sm:py-20">
         <div className="mx-auto max-w-5xl">
-          <SectionTitle eyebrow="O que você vai receber" title="300 Modelos Exclusivos de Lembrancinhas de Natal" />
+          <SectionTitle eyebrow="O que você vai receber" title="300 Modelos Exclusivos de Lembrancinhas de Natal" oneLine />
           <ul className="mx-auto mb-12 grid max-w-3xl gap-3 sm:grid-cols-2">
             {receives.map((r) => (
               <MiniCard key={r.label} icon={r.icon} label={r.label} />
