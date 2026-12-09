@@ -132,7 +132,7 @@ function Index() {
       {/* What you get */}
       <section className="bg-card px-5 py-16 sm:py-20">
         <div className="mx-auto max-w-5xl">
-          <SectionTitle eyebrow="O que você vai receber" title="300 lembrancinhas lindas, prontas para encantar" />
+          <SectionTitle eyebrow="O que você vai receber" title="300 Modelos Exclusivos de Lembrancinhas de Natal" />
           <ul className="mx-auto mb-12 grid max-w-3xl gap-3 sm:grid-cols-2">
             {receives.map((r) => (
               <Bullet key={r}>{r}</Bullet>
