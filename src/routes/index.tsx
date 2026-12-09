@@ -162,6 +162,25 @@ function Index() {
             ))}
           </div>
         </div>
+        <div className="esteira -mx-5 mt-10 overflow-hidden" aria-label="Exemplos de lembrancinhas">
+          <div className="esteira-track flex w-max gap-3 sm:gap-4">
+            {[...Array(2)].flatMap((_, k) =>
+              [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => (
+                <img
+                  key={`${k}-${n}`}
+                  src={`/images/esteira-0${n}.webp`}
+                  alt={k === 0 ? `Modelo de lembrancinha ${n}` : ""}
+                  aria-hidden={k === 1}
+                  loading="lazy"
+                  decoding="async"
+                  width={500}
+                  height={500}
+                  className="size-40 shrink-0 rounded-2xl border border-border object-cover shadow-sm sm:size-56"
+                />
+              )),
+            )}
+          </div>
+        </div>
       </section>
 
       {/* Bonuses */}
