@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
-import { Check, ChevronDown, Gift, Printer, ShieldCheck, Sparkles, X, Scissors, CreditCard, Mail } from "lucide-react";
+import { Check, ChevronDown, Gift, Printer, ShieldCheck, Sparkles, X, Scissors, CreditCard, Mail, FileText, Palette, type LucideIcon } from "lucide-react";
 import { CHECKOUT, withTracking } from "@/lib/checkout";
 
 export const Route = createFileRoute("/")({
@@ -44,13 +44,13 @@ function SectionTitle({ eyebrow, title }: { eyebrow?: string; title: string }) {
   );
 }
 
-const receives = [
-  "300 modelos variados e criativos",
-  "Arquivos em PDF prontos para impressão",
-  "Artes natalinas em alta qualidade",
-  "Impressão em casa ou na gráfica",
-  "Prontas para recortar, montar e presentear",
-  "Opções para doces e pequenos brindes",
+const receives: { icon: LucideIcon; label: string }[] = [
+  { icon: Sparkles, label: "300 modelos variados e criativos" },
+  { icon: FileText, label: "Arquivos em PDF prontos para impressão" },
+  { icon: Palette, label: "Artes natalinas em alta qualidade" },
+  { icon: Printer, label: "Impressão em casa ou na gráfica" },
+  { icon: Scissors, label: "Prontas para recortar, montar e presentear" },
+  { icon: Gift, label: "Opções para doces e pequenos brindes" },
 ];
 
 const bonuses = [
@@ -78,6 +78,17 @@ function Bullet({ children, muted = false }: { children: ReactNode; muted?: bool
         {muted ? <X className="h-3 w-3" /> : <Check className="h-3 w-3" strokeWidth={3} />}
       </span>
       <span className={muted ? "text-muted-foreground" : ""}>{children}</span>
+    </li>
+  );
+}
+
+function MiniCard({ icon: Icon, label }: { icon: LucideIcon; label: string }) {
+  return (
+    <li className="flex items-center gap-3 rounded-2xl border border-border bg-background px-4 py-3.5 shadow-sm">
+      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+        <Icon className="h-4 w-4" strokeWidth={2.2} />
+      </span>
+      <span className="text-sm font-medium leading-snug text-foreground">{label}</span>
     </li>
   );
 }
@@ -135,7 +146,7 @@ function Index() {
           <SectionTitle eyebrow="O que você vai receber" title="300 Modelos Exclusivos de Lembrancinhas de Natal" />
           <ul className="mx-auto mb-12 grid max-w-3xl gap-3 sm:grid-cols-2">
             {receives.map((r) => (
-              <Bullet key={r}>{r}</Bullet>
+              <MiniCard key={r.label} icon={r.icon} label={r.label} />
             ))}
           </ul>
           <div className="columns-2 gap-3 sm:gap-4 md:columns-3">
