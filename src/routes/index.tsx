@@ -121,7 +121,6 @@ function Index() {
             </ul>
             <div className="mt-8">
               <CtaLink href={CHECKOUT.premium}>QUERO MEU ACESSO AGORA</CtaLink>
-              <p className="mt-3 text-sm text-muted-foreground">Kit Premium por apenas <strong className="text-emerald-deep">R$ 17,90</strong></p>
             </div>
           </div>
           <div className="hidden md:block">
