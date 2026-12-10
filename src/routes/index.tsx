@@ -3,15 +3,19 @@ import { useEffect, useState, type ReactNode } from "react";
 import { Check, ChevronDown, Gift, Printer, ShieldCheck, Sparkles, X, Scissors, CreditCard, Mail, FileText, Palette, type LucideIcon } from "lucide-react";
 import { CHECKOUT, withTracking } from "@/lib/checkout";
 
+const META_DESCRIPTION =
+  "300 modelos de lembrancinhas de Natal em PDF por R$ 5,00. No Kit Premium: mais de 500 modelos + 5 bônus. É só imprimir, recortar e montar.";
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "300 Lembrancinhas de Natal Prontas para Imprimir" },
-      { name: "description", content: "Kit com 300 modelos de lembrancinhas de Natal em PDF + 5 bônus. É só imprimir, recortar e montar." },
+      { name: "description", content: META_DESCRIPTION },
       { property: "og:title", content: "300 Lembrancinhas de Natal Prontas para Imprimir" },
-      { property: "og:description", content: "Kit com 300 modelos em PDF + 5 bônus. É só imprimir, recortar e montar." },
+      { property: "og:description", content: META_DESCRIPTION },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:description", content: META_DESCRIPTION },
     ],
   }),
   component: Index,
@@ -28,6 +32,21 @@ function CtaLink({ href, children, className = "" }: { href: string; children: R
   return (
     <a
       href={withTracking(href, search)}
+      className={`inline-flex min-h-14 w-full items-center justify-center rounded-full bg-primary px-6 py-4 text-center text-base font-bold tracking-wide text-primary-foreground shadow-[0_12px_30px_-12px_var(--primary)] transition hover:brightness-110 active:scale-[0.99] sm:w-auto sm:px-10 ${className}`}
+    >
+      {children}
+    </a>
+  );
+}
+
+function PlansCtaLink({ children, className = "" }: { children: ReactNode; className?: string }) {
+  return (
+    <a
+      href="#planos"
+      onClick={(event) => {
+        event.preventDefault();
+        document.getElementById("planos")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }}
       className={`inline-flex min-h-14 w-full items-center justify-center rounded-full bg-primary px-6 py-4 text-center text-base font-bold tracking-wide text-primary-foreground shadow-[0_12px_30px_-12px_var(--primary)] transition hover:brightness-110 active:scale-[0.99] sm:w-auto sm:px-10 ${className}`}
     >
       {children}
@@ -77,7 +96,7 @@ const faqs = [
   ["Funciona em qualquer impressora?", "Você pode imprimir em casa ou levar os arquivos até uma gráfica de sua preferência."],
   ["Posso imprimir quantas vezes quiser?", "Você pode imprimir novamente sempre que precisar para uso próprio."],
   ["Preciso saber mexer no Canva ou em algum programa?", "Não. As lembrancinhas já vão prontas para impressão. É só escolher o modelo, imprimir, recortar e montar."],
-  ["Os bônus já estão inclusos?", "Sim. Os cinco bônus fazem parte do Kit Premium."],
+  ["Os bônus já estão inclusos?", "Os 5 bônus estão incluídos somente no Kit Premium. O Kit Básico entrega os 300 modelos de lembrancinhas."],
   ["Até quando terei acesso?", "O acesso será disponibilizado após a confirmação do pagamento, conforme as condições de entrega do produto."],
 ] as const;
 
@@ -136,12 +155,12 @@ function Index() {
               <HeroImage />
             </div>
             <ul className="mx-auto mt-8 max-w-sm space-y-3 text-left md:mx-0">
-              <Bullet>300 modelos + 5 bônus exclusivos</Bullet>
+              <Bullet>300 modelos de lembrancinhas por apenas R$ 5,00</Bullet>
               <Bullet>Imprima em casa ou na gráfica</Bullet>
               <Bullet>Sem precisar de Canva ou programas</Bullet>
             </ul>
             <div className="mt-8">
-              <CtaLink href={CHECKOUT.premium}>QUERO MEU ACESSO AGORA</CtaLink>
+              <PlansCtaLink>QUERO MEUS 300 MODELOS</PlansCtaLink>
             </div>
           </div>
           <div className="hidden md:block">
@@ -154,6 +173,7 @@ function Index() {
       <section className="bg-card px-5 py-16 sm:py-20">
         <div className="mx-auto max-w-5xl">
           <SectionTitle eyebrow="O que você vai receber" title="300 Modelos Exclusivos de Lembrancinhas de Natal" oneLine />
+          <p className="-mt-6 mb-10 text-center text-sm text-muted-foreground">Kit Premium: mais de 500 modelos + 5 bônus.</p>
         </div>
         <div className="esteira -mx-5 mb-10 overflow-hidden" aria-label="Exemplos de lembrancinhas">
           <div className="esteira-track flex w-max gap-3 sm:gap-4">
@@ -246,13 +266,20 @@ function Index() {
         <div className="mx-auto max-w-5xl">
           <SectionTitle title="💬 O Que Dizem Sobre Nosso Material" />
           <div className="columns-1 gap-4 sm:columns-2">
-            {[1, 2, 3, 4].map((n) => (
+            {[
+              [1, 348],
+              [2, 402],
+              [3, 540],
+              [4, 282],
+            ].map(([n, height]) => (
               <img
                 key={n}
                 src={`/images/avaliacao-0${n}.webp`}
                 alt={`Print de avaliação de cliente no WhatsApp ${n}`}
                 loading="lazy"
                 decoding="async"
+                width={700}
+                height={height}
                 className="mb-4 w-full break-inside-avoid rounded-2xl border border-border bg-card shadow-sm"
               />
             ))}
@@ -269,8 +296,8 @@ function Index() {
               <h3 className="text-sm font-bold uppercase tracking-[0.18em] text-muted-foreground">Kit Básico</h3>
               <p className="mt-3 font-display text-5xl font-bold text-emerald-deep">R$ 5,00</p>
               <ul className="mt-6 space-y-3 text-sm">
-                <Bullet>50 modelos de lembrancinhas de Natal</Bullet>
-                <Bullet>Arquivos em PDF</Bullet>
+                <Bullet><strong>300 modelos de lembrancinhas de Natal</strong></Bullet>
+                <Bullet>Arquivos em PDF prontos para imprimir</Bullet>
                 <Bullet>Impressão para uso próprio</Bullet>
                 <Bullet>Acesso após a confirmação do pagamento</Bullet>
                 <Bullet muted>Sem bônus</Bullet>
@@ -291,8 +318,8 @@ function Index() {
               <h3 className="text-sm font-bold uppercase tracking-[0.18em] text-gold">Kit Premium</h3>
               <p className="mt-3 font-display text-5xl font-bold text-emerald-deep">R$ 17,90</p>
               <ul className="mt-6 space-y-3 text-sm">
-                <Bullet>300 modelos de lembrancinhas de Natal</Bullet>
-                <Bullet>Arquivos em PDF</Bullet>
+                <Bullet><strong>Mais de 500 modelos de lembrancinhas de Natal</strong></Bullet>
+                <Bullet>Arquivos em PDF prontos para imprimir</Bullet>
                 <Bullet>Impressão para uso próprio</Bullet>
                 <Bullet>Acesso após a confirmação do pagamento</Bullet>
                 <Bullet><strong>Bônus 1:</strong> 300 frases e mensagens de Natal</Bullet>
@@ -360,7 +387,7 @@ function Index() {
             Economize tempo, tenha centenas de opções e prepare suas lembrancinhas sem precisar criar tudo do zero.
           </p>
           <div className="mt-8">
-            <CtaLink href={CHECKOUT.premium} className="bg-gold text-emerald-deep">QUERO MEU KIT PREMIUM AGORA</CtaLink>
+            <PlansCtaLink className="bg-gold text-emerald-deep">ESCOLHER MEU KIT</PlansCtaLink>
           </div>
         </div>
       </section>
