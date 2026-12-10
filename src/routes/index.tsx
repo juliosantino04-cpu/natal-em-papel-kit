@@ -154,13 +154,8 @@ function Index() {
       <section className="bg-card px-5 py-16 sm:py-20">
         <div className="mx-auto max-w-5xl">
           <SectionTitle eyebrow="O que você vai receber" title="300 Modelos Exclusivos de Lembrancinhas de Natal" oneLine />
-          <ul className="mx-auto grid max-w-3xl gap-3 sm:grid-cols-2">
-            {receives.map((r) => (
-              <MiniCard key={r.label} icon={r.icon} label={r.label} />
-            ))}
-          </ul>
         </div>
-        <div className="esteira -mx-5 mt-10 overflow-hidden" aria-label="Exemplos de lembrancinhas">
+        <div className="esteira -mx-5 mb-10 overflow-hidden" aria-label="Exemplos de lembrancinhas">
           <div className="esteira-track flex w-max gap-3 sm:gap-4">
             {[...Array(2)].flatMap((_, k) =>
               [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => (
@@ -173,11 +168,18 @@ function Index() {
                   decoding="async"
                   width={500}
                   height={500}
-                  className="size-40 shrink-0 rounded-2xl border border-border object-cover shadow-sm sm:size-56"
+                  className="size-48 shrink-0 rounded-2xl border border-border object-cover shadow-sm sm:size-64"
                 />
               )),
             )}
           </div>
+        </div>
+        <div className="mx-auto max-w-5xl">
+          <ul className="mx-auto grid max-w-3xl gap-3 sm:grid-cols-2">
+            {receives.map((r) => (
+              <MiniCard key={r.label} icon={r.icon} label={r.label} />
+            ))}
+          </ul>
         </div>
       </section>
 
