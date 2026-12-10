@@ -148,9 +148,6 @@ function Index() {
       <header className="px-5 pt-10 pb-16 sm:pt-16">
         <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
           <div className="text-center md:text-left">
-            <h1 className="font-display text-4xl font-bold leading-[1.05] text-emerald-deep sm:text-5xl">
-              🎄 300 Modelos de Lembrancinhas de Natal Prontas para Imprimir!
-            </h1>
             <div className="mx-auto mt-8 max-w-sm md:hidden">
               <HeroImage />
             </div>
@@ -184,7 +181,7 @@ function Index() {
                   src={`/images/esteira-0${n}.webp`}
                   alt={k === 0 ? `Modelo de lembrancinha ${n}` : ""}
                   aria-hidden={k === 1}
-                  loading="lazy"
+                  loading="eager"
                   decoding="async"
                   width={500}
                   height={500}
