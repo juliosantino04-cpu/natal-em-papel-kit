@@ -275,7 +275,7 @@ function Index() {
               <ul className="mt-6 space-y-3 text-sm">
                 <Bullet><strong>300 modelos de lembrancinhas de Natal</strong></Bullet>
                 <Bullet>Arquivos em PDF </Bullet>
-                <Bullet>Impressão para uso próprio</Bullet>
+                <Bullet>Impressões ilimitadas</Bullet>
                 <Bullet>Acesso imediato após o pagamento</Bullet>
                 <Bullet muted>Sem bônus</Bullet>
               </ul>
@@ -300,7 +300,7 @@ function Index() {
               <ul className="mt-6 space-y-3 text-sm">
                 <Bullet><strong>Mais de 500 modelos de lembrancinhas de Natal</strong></Bullet>
                 <Bullet>Arquivos em PDF </Bullet>
-                <Bullet>Impressão para uso próprio</Bullet>
+                <Bullet>Impressões ilimitadas</Bullet>
                 <Bullet>Acesso imediato após o pagamento</Bullet>
                 <Bullet gift><strong>Bônus 1:</strong> 300 frases e mensagens de Natal</Bullet>
                 <Bullet gift><strong>Bônus 2:</strong> 30 artes prontas para divulgação</Bullet>
