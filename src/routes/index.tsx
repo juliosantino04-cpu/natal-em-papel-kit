@@ -160,7 +160,7 @@ function Index() {
               <Bullet>Sem precisar de Canva ou programas</Bullet>
             </ul>
             <div className="mt-8">
-              <PlansCtaLink>Conhecer ofertas</PlansCtaLink>
+              <PlansCtaLink>Quero meu acesso</PlansCtaLink>
             </div>
           </div>
           <div className="hidden md:block">
