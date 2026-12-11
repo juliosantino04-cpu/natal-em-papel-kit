@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
-import { Check, ChevronDown, Gift, Printer, ShieldCheck, Sparkles, X, Scissors, CreditCard, Mail, FileText, Palette, ArrowRight, type LucideIcon } from "lucide-react";
+import { Check, ChevronDown, Gift, Printer, ShieldCheck, Sparkles, X, Scissors, FileText, Palette, ArrowRight, type LucideIcon } from "lucide-react";
 import { CHECKOUT, withTracking } from "@/lib/checkout";
 
 const META_DESCRIPTION =
@@ -231,31 +231,6 @@ function Index() {
               <p className="mt-1 text-sm opacity-80">já vêm incluídos no Kit Premium</p>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* How it works */}
-      <section className="bg-card px-5 py-16 sm:py-20">
-        <div className="mx-auto max-w-4xl">
-          <SectionTitle eyebrow="Simples assim" title="Como funciona" />
-          <ol className="grid gap-6 sm:grid-cols-3">
-            {[
-              [CreditCard, "Escolha seu plano e realize o pagamento."],
-              [Mail, "Receba as instruções de acesso ao material digital."],
-              [Printer, "Escolha seus modelos, imprima, recorte e monte."],
-            ].map(([Icon, text], i) => {
-              const I = Icon as typeof Printer;
-              return (
-                <li key={i} className="text-center">
-                  <span className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full border-2 border-gold text-emerald-deep">
-                    <I className="h-6 w-6" />
-                  </span>
-                  <p className="text-xs font-bold tracking-[0.2em] text-gold">PASSO {i + 1}</p>
-                  <p className="mt-2 font-medium">{text as string}</p>
-                </li>
-              );
-            })}
-          </ol>
         </div>
       </section>
 
