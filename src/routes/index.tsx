@@ -293,7 +293,8 @@ function Index() {
                 ★ MAIS COMPLETO
               </span>
               <h3 className="text-sm font-bold uppercase tracking-[0.18em] text-gold">Kit Premium</h3>
-              <p className="mt-3 font-display text-5xl font-bold text-emerald-deep">R$ 17,90</p>
+              <p className="mt-3 text-base font-semibold text-muted-foreground line-through">R$ 49,90</p>
+              <p className="font-display text-5xl font-bold text-emerald-deep">R$ 17,90</p>
               <ul className="mt-6 space-y-3 text-sm">
                 <Bullet><strong>Mais de 500 modelos de lembrancinhas de Natal</strong></Bullet>
                 <Bullet>Arquivos em PDF prontos para imprimir</Bullet>
