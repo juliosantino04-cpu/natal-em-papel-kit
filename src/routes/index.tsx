@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
-import { Check, ChevronDown, Gift, Printer, ShieldCheck, Sparkles, X, Scissors, CreditCard, Mail, FileText, Palette, type LucideIcon } from "lucide-react";
+import { Check, ChevronDown, Gift, Printer, ShieldCheck, Sparkles, X, Scissors, CreditCard, Mail, FileText, Palette, ArrowRight, type LucideIcon } from "lucide-react";
 import { CHECKOUT, withTracking } from "@/lib/checkout";
 
 const META_DESCRIPTION =
@@ -160,7 +160,10 @@ function Index() {
               <Bullet>Sem precisar de Canva ou programas</Bullet>
             </ul>
             <div className="mt-8">
-              <PlansCtaLink>Quero meu acesso</PlansCtaLink>
+              <PlansCtaLink>
+                Quero meu acesso
+                <ArrowRight size={20} className="ml-2 shrink-0" aria-hidden />
+              </PlansCtaLink>
             </div>
           </div>
           <div className="hidden md:block">
