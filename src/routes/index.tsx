@@ -141,7 +141,7 @@ function Index() {
     <div className="min-h-screen bg-background text-foreground">
       {/* Top bar */}
       <div className="bg-emerald-deep px-4 py-2.5 text-center text-xs font-semibold tracking-wide text-primary-foreground sm:text-sm">
-        <span className="text-gold">✦</span> OFERTA ESPECIAL DE NATAL — por tempo limitado <span className="text-gold">✦</span>
+        <span className="text-gold">✦</span>&nbsp; OFERTA DE NATAL VALIDA ATÉ HOJE&nbsp;&nbsp;<span className="text-gold">✦</span>
       </div>
 
       {/* Hero */}
