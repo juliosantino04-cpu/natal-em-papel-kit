@@ -290,7 +290,7 @@ function Index() {
 
             <div className="relative order-1 rounded-3xl border-2 border-gold bg-card p-7 shadow-[0_24px_60px_-24px_var(--emerald-deep)] md:order-2">
               <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-festive px-4 py-1.5 text-xs font-bold tracking-wider text-primary-foreground">
-                ★ MAIS COMPLETO
+                ★ MAIS ESCOLHIDO
               </span>
               <h3 className="text-sm font-bold uppercase tracking-[0.18em] text-gold">Kit Premium</h3>
               <p className="mt-3 font-display text-2xl font-bold text-muted-foreground">
