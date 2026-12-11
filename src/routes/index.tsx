@@ -154,11 +154,6 @@ function Index() {
             <div className="mx-auto mt-8 max-w-sm md:hidden">
               <HeroImage />
             </div>
-            <ul className="mx-auto mt-8 max-w-sm space-y-3 text-left md:mx-0">
-              <Bullet>300 modelos de lembrancinhas por apenas R$ 5,00</Bullet>
-              <Bullet>Imprima em casa ou na gráfica</Bullet>
-              <Bullet>Sem precisar de Canva ou programas</Bullet>
-            </ul>
             <div className="mt-8">
               <PlansCtaLink>
                 Quero meu acesso
