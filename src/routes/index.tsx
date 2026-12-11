@@ -276,7 +276,7 @@ function Index() {
                 <Bullet><strong>300 modelos de lembrancinhas de Natal</strong></Bullet>
                 <Bullet>Arquivos em PDF prontos para imprimir</Bullet>
                 <Bullet>Impressão para uso próprio</Bullet>
-                <Bullet>Acesso após a confirmação do pagamento</Bullet>
+                <Bullet>Acesso imediato após o pagamento</Bullet>
                 <Bullet muted>Sem bônus</Bullet>
               </ul>
               <button
@@ -301,7 +301,7 @@ function Index() {
                 <Bullet><strong>Mais de 500 modelos de lembrancinhas de Natal</strong></Bullet>
                 <Bullet>Arquivos em PDF prontos para imprimir</Bullet>
                 <Bullet>Impressão para uso próprio</Bullet>
-                <Bullet>Acesso após a confirmação do pagamento</Bullet>
+                <Bullet>Acesso imediato após o pagamento</Bullet>
                 <Bullet gift><strong>Bônus 1:</strong> 300 frases e mensagens de Natal</Bullet>
                 <Bullet gift><strong>Bônus 2:</strong> 30 artes prontas para divulgação</Bullet>
                 <Bullet gift><strong>Bônus 3:</strong> 30 itens de decoração natalina</Bullet>
