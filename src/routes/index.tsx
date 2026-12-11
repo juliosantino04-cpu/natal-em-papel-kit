@@ -274,7 +274,7 @@ function Index() {
               <p className="mt-3 font-display text-5xl font-bold text-emerald-deep">R$ 5,00</p>
               <ul className="mt-6 space-y-3 text-sm">
                 <Bullet><strong>300 modelos de lembrancinhas de Natal</strong></Bullet>
-                <Bullet>Arquivos em PDF prontos para imprimir</Bullet>
+                <Bullet>Arquivos em PDF </Bullet>
                 <Bullet>Impressão para uso próprio</Bullet>
                 <Bullet>Acesso imediato após o pagamento</Bullet>
                 <Bullet muted>Sem bônus</Bullet>
@@ -299,7 +299,7 @@ function Index() {
               <p className="font-display text-5xl font-bold text-emerald-deep">R$ 17,90</p>
               <ul className="mt-6 space-y-3 text-sm">
                 <Bullet><strong>Mais de 500 modelos de lembrancinhas de Natal</strong></Bullet>
-                <Bullet>Arquivos em PDF prontos para imprimir</Bullet>
+                <Bullet>Arquivos em PDF </Bullet>
                 <Bullet>Impressão para uso próprio</Bullet>
                 <Bullet>Acesso imediato após o pagamento</Bullet>
                 <Bullet gift><strong>Bônus 1:</strong> 300 frases e mensagens de Natal</Bullet>
