@@ -100,12 +100,16 @@ const faqs = [
   ["Até quando terei acesso?", "O acesso será disponibilizado após a confirmação do pagamento, conforme as condições de entrega do produto."],
 ] as const;
 
-function Bullet({ children, muted = false }: { children: ReactNode; muted?: boolean }) {
+function Bullet({ children, muted = false, gift = false }: { children: ReactNode; muted?: boolean; gift?: boolean }) {
   return (
     <li className="flex items-start gap-3">
-      <span className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${muted ? "bg-muted text-muted-foreground" : "bg-primary text-primary-foreground"}`}>
-        {muted ? <X className="h-3 w-3" /> : <Check className="h-3 w-3" strokeWidth={3} />}
-      </span>
+      {gift ? (
+        <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center text-base leading-none">🎁</span>
+      ) : (
+        <span className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${muted ? "bg-muted text-muted-foreground" : "bg-primary text-primary-foreground"}`}>
+          {muted ? <X className="h-3 w-3" /> : <Check className="h-3 w-3" strokeWidth={3} />}
+        </span>
+      )}
       <span className={muted ? "text-muted-foreground" : ""}>{children}</span>
     </li>
   );
@@ -295,11 +299,11 @@ function Index() {
                 <Bullet>Arquivos em PDF prontos para imprimir</Bullet>
                 <Bullet>Impressão para uso próprio</Bullet>
                 <Bullet>Acesso após a confirmação do pagamento</Bullet>
-                <Bullet><strong>Bônus 1:</strong> 300 frases e mensagens de Natal</Bullet>
-                <Bullet><strong>Bônus 2:</strong> 30 artes prontas para divulgação</Bullet>
-                <Bullet><strong>Bônus 3:</strong> 30 itens de decoração natalina</Bullet>
-                <Bullet><strong>Bônus 4:</strong> 150 modelos de tags natalinas</Bullet>
-                <Bullet><strong>Bônus 5:</strong> 30 cartões de Natal</Bullet>
+                <Bullet gift><strong>Bônus 1:</strong> 300 frases e mensagens de Natal</Bullet>
+                <Bullet gift><strong>Bônus 2:</strong> 30 artes prontas para divulgação</Bullet>
+                <Bullet gift><strong>Bônus 3:</strong> 30 itens de decoração natalina</Bullet>
+                <Bullet gift><strong>Bônus 4:</strong> 150 modelos de tags natalinas</Bullet>
+                <Bullet gift><strong>Bônus 5:</strong> 30 cartões de Natal</Bullet>
               </ul>
               <CtaLink href={CHECKOUT.premium} className="mt-8 sm:w-full">QUERO O KIT PREMIUM</CtaLink>
             </div>
